@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f2">
+  <meta name="description" content="A community food waste recycling service connecting residents, shared composting stations, and local farms.">
+  <title>CLOOP — Yizheng Wang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=homepage-manrope-2">
+  <link rel="stylesheet" href="speech-project.css?v=article-layout-3">
+</head>
+<body class="case-study-page">
+  <div class="site-shell">
+    <header class="topbar">
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html#about">About</a>
+        <a class="nav-link" href="index.html#experience">Experience</a>
+        <a class="nav-link active" href="index.html#projects">Projects</a>
+            <a class="nav-link" href="assets/Yizheng_Wang_CV.pdf" target="_blank" rel="noopener">CV</a>
+        <a class="nav-contact" href="mailto:yizheng.wang@ip-paris.fr">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="case-main">
+      <a class="case-back" href="index.html#projects">← Selected projects</a>
+      <article class="case-article">
+        <header class="article-header">
+          <p class="article-meta">March–June 2024 · Core77 Design Awards, Student Notable</p>
+          <h1>CLOOP</h1>
+          <p class="article-lead">Making community food waste recycling easier to repeat.</p>
+          <p class="article-details">Product Design · User Research · Service Design · Interaction Design</p>
+        </header>
+
+        <figure class="article-figure">
+          <img src="assets/projects/cloop/images/2.jpg" alt="CLOOP community food-waste recycling concept overview">
+          <figcaption>CLOOP service concept.</figcaption>
+        </figure>
+        <section class="article-section">
+          <h2>Overview</h2>
+          <p>CLOOP is a community food-waste recycling concept that connects a shared composting station, QR-coded biodegradable bags, and a resident app. Residents earn points when they drop off sorted food waste. They can redeem points for more bags at the station or use them toward organic produce from partner farms. The proposed service turns collected waste into fertilizer for those farms, bringing produce back to the community.</p>
+          <p><strong>My contribution.</strong> I conducted field research and resident interviews, helped define the service and its points-based incentives, and designed the mobile and station interfaces. I translated feature requirements into user flows, information architecture, and high-fidelity Figma prototypes.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Discovering why residents did not sort regularly</h2>
+          <p>During field visits and interviews, we found that residents understood why food waste should be sorted, yet participation was low. Some said a reward would make them more willing to sort regularly, especially if they could see their waste contribute to something tangible. Residents living near a waste treatment site also described odors that disrupted daily life.</p>
+          <p>We reviewed existing composting products alongside the interviews. Household units had limited capacity and placed the cost and upkeep on individual households. Larger units could handle more waste, but their size and operating requirements made them harder to fit into everyday community use. This led us to explore a shared neighborhood drop-off point with initial processing on site and final processing at an existing facility.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Defining the product requirements</h2>
+          <p>The service needed to make routine drop-off straightforward, give residents immediate feedback, and provide a practical reason to return. It also needed a credible path for the waste after collection.</p>
+          <ul>
+            <li>To encourage repeat participation, award points after drop-off and offer bags or partner-farm produce as rewards.</li>
+            <li>To address odor, propose on-site pre-processing with filtration, followed by centralized fertilizer production.</li>
+            <li>To balance capacity with everyday use, use shared stations for resident-facing tasks and a fertilizer plant for final processing.</li>
+          </ul>
+        </section>
+
+        <section class="article-section">
+          <h2>Designing the service across residents and partners</h2>
+          <p>We mapped both material and financial flows. Residents bring sorted food waste to the station, where it is processed into <strong>pre-compost</strong>, an intermediate material. Regional collection takes it to fertilizer plants, where it becomes organic fertilizer. Partner farms use the fertilizer to grow produce, which residents can buy through the app. Nearby stores serve as distribution points in the proposed delivery flow.</p>
+          <p>The map also surfaced operating dependencies. The service operator would need to keep stations stocked with bags, coordinate collection, pay for processing, and procure produce from farms. The produce offer depends on those partnerships and on whether collection, processing, and fulfillment costs can support it.</p>
+          <figure class="article-figure article-figure-poster">
+            <img src="assets/projects/cloop/images/1.jpg" alt="CLOOP shared food-waste drop-off machine">
+            <figcaption>Shared community drop-off station.</figcaption>
+          </figure>
+        </section>
+
+        <section class="article-section">
+          <h2>Mapping the resident journey</h2>
+          <ol>
+            <li><strong>Find a station.</strong> Use the app map to locate a nearby station and check its bag availability.</li>
+            <li><strong>Scan and drop off.</strong> Bring sorted food waste in a CLOOP bag, scan its QR code at the station, and follow the on-screen prompts.</li>
+            <li><strong>Get confirmation.</strong> The station shows the recorded weight and points earned. Residents can review their activity in the app.</li>
+            <li><strong>Use points.</strong> Redeem points for bag rolls by scanning a personal code at the station, or apply them toward produce from partner farms in the online store.</li>
+          </ol>
+          <p>The two codes support different tasks: the bag code is scanned at drop-off, while the personal code identifies the account when residents redeem points for bags.</p>
+          <figure class="article-figure article-figure-poster">
+            <img src="assets/projects/cloop/images/4.jpg" alt="Service journey poster showing resident interactions with CLOOP">
+            <figcaption>Resident service journey.</figcaption>
+          </figure>
+        </section>
+
+        <section class="article-section">
+          <h2>Turning the journey into two Figma prototypes</h2>
+          <h3>At the station</h3>
+          <p>I designed short prompts for scanning and depositing waste, followed by confirmation of the recorded weight and points. The bag-redemption flow lets residents select a quantity, scan their personal code, and see confirmation and their remaining balance. These screens focus on what residents need while standing at the machine.</p>
+          <h3>In the app</h3>
+          <p>I gave the station map and produce store prominent entry points on Home, placed the personal code in its own tab for quick access at the station, and grouped points, activity, and orders under Account. The contribution dashboard lets residents review their activity over time.</p>
+          <figure class="article-figure article-figure-poster">
+            <img src="assets/projects/cloop/images/3.png" alt="CLOOP mobile app and station user-interface poster">
+            <figcaption>Mobile app and station interface prototypes.</figcaption>
+          </figure>
+          <p>The station handles immediate actions and feedback. The app supports planning, tracking, and shopping.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Outcome and what I would validate next</h2>
+          <p>The project delivered a service map, an end-to-end resident journey, and high-fidelity prototypes for the app and station. CLOOP received <strong>Student Notable recognition at the 2024 Core77 Design Awards.</strong></p>
+          <p>For a first pilot, I would prioritize drop-off, confirmation, and bag redemption. Together, they test whether residents can complete the core task and have a practical reason to repeat it. I would track first-time drop-off completion, scan failures, repeat drop-offs over four weeks, and bag redemption. On the operations side, I would track odor complaints, station downtime, and collection and processing costs. I would evaluate produce redemption after confirming that partner supply and delivery can support it consistently.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Product skills demonstrated</h2>
+          <ul>
+            <li><strong>Research and problem framing:</strong> combined field visits and resident interviews to identify barriers to routine sorting.</li>
+            <li><strong>Product and service planning:</strong> translated research into a repeatable service loop, incentives, requirements, and operating dependencies.</li>
+            <li><strong>Interaction and information design:</strong> connected the station and app through clear user flows, information architecture, and prototypes.</li>
+            <li><strong>Validation planning:</strong> defined user and operational measures for a first pilot.</li>
+          </ul>
+        </section>
+
+        <nav class="case-next" aria-label="More portfolio links"><a href="index.html#projects">← More projects</a><a href="mailto:yizheng.wang@ip-paris.fr">Get in touch ↗</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer"><span>© 2026 Yizheng Wang</span><span>Designed with curiosity in Paris <b class="footer-star">✳</b></span><a href="mailto:yizheng.wang@ip-paris.fr">Say hello ↗</a></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

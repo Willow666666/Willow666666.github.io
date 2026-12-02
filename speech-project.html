@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f2">
+  <meta name="description" content="A product case study on making machine-learning speech tools easier to understand and use.">
+  <title>Machine Learning Speech Platform — Yizheng Wang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=homepage-manrope-2">
+  <link rel="stylesheet" href="speech-project.css?v=article-layout-3">
+</head>
+<body class="case-study-page">
+  <div class="site-shell">
+    <header class="topbar">
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html#about">About</a>
+        <a class="nav-link" href="index.html#experience">Experience</a>
+        <a class="nav-link active" href="index.html#projects">Projects</a>
+            <a class="nav-link" href="assets/Yizheng_Wang_CV.pdf" target="_blank" rel="noopener">CV</a>
+        <a class="nav-contact" href="mailto:yizheng.wang@ip-paris.fr">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="case-main">
+      <a class="case-back" href="index.html#projects">← Selected projects</a>
+      <article class="case-article">
+        <header class="article-header">
+          <p class="article-meta">LISN Laboratory · Product case study · 2026</p>
+          <h1>Machine Learning Speech Platform</h1>
+          <p class="article-lead">Making complex speech models easier to explore, understand, and use.</p>
+          <p class="article-details">Research Intern · 4 months · Svelte, JavaScript, HTTP APIs</p>
+        </header>
+
+        <figure class="article-figure article-video">
+          <video controls preload="metadata" playsinline>
+            <source src="assets/projects/speech-platform/videos/The%20introduction%20video.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+          </video>
+          <figcaption>Product walkthrough: configure parameters, synthesize speech, and explore the output.</figcaption>
+        </figure>
+
+        <section class="article-section">
+          <h2>Overview</h2>
+          <p>During my four-month internship at LISN (CNRS, Université Paris-Saclay), I helped design and develop an interactive web platform for speech synthesis and acoustic analysis. The project connected existing research models to a workflow where users could change speech parameters, generate audio, and inspect the results.</p>
+          <p>My contribution spanned requirement analysis, workflow and interface design, frontend implementation, API integration, usability evaluation, and iteration with researchers across machine learning, speech processing, and human-computer interaction.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Product challenge</h2>
+          <p>Although the research models offered powerful capabilities, their parameters and acoustic concepts created a learning barrier. Users also needed a clearer connection between the values they changed and the sound they heard. The product opportunity was to bring controls, synthesis, playback, and acoustic analysis into one understandable workflow.</p>
+          <p>We focused on three goals: make the models easier to access, help users interpret the effects of their changes, and support exploration through a clear cycle of configuring, synthesizing, comparing, and refining.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Product design and delivery</h2>
+          <p>We began with vowel synthesis as a focused use case. I translated the requirements into functional modules, user workflows, and interface prototypes.</p>
+          <figure class="article-figure">
+            <img src="assets/projects/speech-platform/images/2.png" alt="Initial prototype design for the speech synthesis platform">
+            <figcaption>Initial prototype design</figcaption>
+          </figure>
+          <p>The resulting workflow supported four core tasks:</p>
+          <ul>
+            <li>Configure pitch using baseline and Fujisaki phrase and accent controls.</li>
+            <li>Edit vowel quality using presets and formant controls.</li>
+            <li>Compose a sequence by arranging vowel segments on a phonetic timeline.</li>
+            <li>Generate speech and inspect the audio with waveform and acoustic visualizations.</li>
+          </ul>
+          <p>I built the frontend in Svelte and JavaScript and integrated existing machine-learning models through HTTP APIs with a Dockerized backend. Working across the interface and integration helped me assess technical feasibility while shaping product decisions.</p>
+          <figure class="article-figure">
+            <img src="assets/projects/speech-platform/images/1.png" alt="Completed speech platform interface with synthesis parameters, vowel controls, and acoustic analysis">
+            <figcaption>Speech platform interface</figcaption>
+          </figure>
+        </section>
+
+        <section class="article-section">
+          <h2>Making acoustic analysis easier to understand</h2>
+          <p>The original Pole Plot was technically meaningful but difficult to interpret without signal-processing expertise. Replacing it with a Bode Plot made the frequency response and its relationship to formants easier to see, while keeping precise numerical controls available. The platform also lets users inspect generated speech through visual analysis.</p>
+          <figure class="article-figure">
+            <img src="assets/projects/speech-platform/images/3.png" alt="Acoustic analysis view showing a speech spectrogram and waveform">
+            <figcaption>Acoustic analysis of generated speech</figcaption>
+          </figure>
+        </section>
+
+        <section class="article-section">
+          <h2>User research and iteration</h2>
+          <p>I conducted task-based usability sessions with three participants, using think-aloud observation and follow-up interviews. The sessions surfaced confusion around custom-vowel saving, output duration, specialist terminology, and timeline interactions.</p>
+          <p>I grouped findings by their impact on task completion and understanding, then used them to prioritize changes. We clarified project import and export actions, refined timeline and Fujisaki editing, and expanded technical documentation. Duration feedback and timeline zoom remained opportunities for future work.</p>
+          <p class="article-note">The study was exploratory and qualitative; its findings guide iteration rather than represent statistically conclusive validation.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Outcome</h2>
+          <p>The project delivered a functional browser-based platform combining pitch control, formant-based vowel editing, timeline sequencing, audio synthesis, acoustic visualization, and project management.</p>
+          <p>It strengthened my ability to translate user needs and technical constraints into product requirements, collaborate across disciplines, and use research findings to guide product delivery and iteration.</p>
+          <p class="article-conclusion">The value of an AI product depends not only on its underlying model, but also on how clearly people can understand and use its capabilities.</p>
+        </section>
+        <nav class="case-next" aria-label="More portfolio links"><a href="index.html#projects">← More projects</a><a href="mailto:yizheng.wang@ip-paris.fr">Get in touch ↗</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer"><span>© 2026 Yizheng Wang</span><span>Designed with curiosity in Paris <b class="footer-star">✳</b></span><a href="mailto:yizheng.wang@ip-paris.fr">Say hello ↗</a></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

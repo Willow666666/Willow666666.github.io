@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f2">
+  <meta name="description" content="A product case study on a real-time, webcam-based AI fitness coach using computer vision and pose estimation.">
+  <title>Real-Time AI Fitness Coach — Yizheng Wang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=homepage-manrope-2">
+  <link rel="stylesheet" href="speech-project.css?v=article-layout-3">
+</head>
+<body class="case-study-page">
+  <div class="site-shell">
+    <header class="topbar">
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html#about">About</a>
+        <a class="nav-link" href="index.html#experience">Experience</a>
+        <a class="nav-link active" href="index.html#projects">Projects</a>
+        <a class="nav-link" href="assets/Yizheng_Wang_CV.pdf" target="_blank" rel="noopener">CV</a>
+        <a class="nav-contact" href="mailto:yizheng.wang@ip-paris.fr">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="case-main">
+      <a class="case-back" href="index.html#projects">← Selected projects</a>
+      <article class="case-article">
+        <header class="article-header">
+          <p class="article-meta">AI product · Computer vision · 2025</p>
+          <h1>Real-Time AI Fitness Coach</h1>
+          <p class="article-lead">Turning webcam-based pose tracking into clear, immediate feedback on exercise form.</p>
+          <p class="article-details">Product Framing · Interaction Design · User Evaluation · MediaPipe · OpenCV</p>
+        </header>
+
+        <figure class="article-figure article-video">
+          <video controls preload="metadata" playsinline>
+            <source src="assets/projects/Real-Time%20AI%20Fitness%20Coach/videos/cv.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+          </video>
+          <figcaption>Prototype walkthrough: exercise recognition and real-time form feedback.</figcaption>
+        </figure>
+
+        <section class="article-section">
+          <h2>Product opportunity</h2>
+          <p>Home exercisers often lack timely guidance on whether a movement is being performed well. Many fitness apps focus on repetition counts, while more specialized systems can require manual exercise selection, wearable sensors, or dedicated cameras.</p>
+          <p>This team project explored a more accessible approach: use a standard webcam to recognize common strength exercises and give people immediate feedback on movement quality, without interrupting the workout to configure each exercise.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Defining the core experience</h2>
+          <p>The prototype focuses on three movements—squats, bicep curls, and lateral raises—and follows a complete repetition before evaluating it. The product combines automatic exercise recognition with a score that helps make movement quality visible.</p>
+          <ul>
+            <li><strong>Recognize the movement:</strong> identify an exercise from body landmarks, without requiring users to select a mode first.</li>
+            <li><strong>Track a complete repetition:</strong> use movement states to avoid scoring partial repetitions or switching exercise types mid-movement.</li>
+            <li><strong>Explain form quality:</strong> combine depth, stability, and left-right symmetry into a visual score, rather than only counting repetitions.</li>
+          </ul>
+          <p>The score weights depth at 40 points, stability at 30, and symmetry at 30. This makes the feedback more informative while keeping it easy to scan during a workout.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Iterating from a working prototype</h2>
+          <p>The interface evolved from a terminal-based prototype to an OpenCV window with feedback overlaid on the camera view, then to a more complete experience with a countdown, animated score indicators, and workout summaries. Each step brought the feedback closer to the exercise itself.</p>
+          <p>Testing also exposed technical and usability edge cases. Initial 2D pose data could not reliably distinguish movements that looked similar from the camera’s perspective. Adding depth information from MediaPipe’s 3D landmarks improved directional detection. We also adjusted movement thresholds to better accommodate body variation and added motion locking to prevent the exercise label from flickering during a repetition.</p>
+          <p>These iterations connect product decisions to technical behavior: users need feedback that is timely and understandable, while the recognition logic must be stable enough to earn their trust.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Evaluation and next opportunities</h2>
+          <p>On two consumer laptops, the prototype maintained approximately 28–32 frames per second. In a detection evaluation with 15 volunteers, recognition accuracy reached 90% for squats, 88% for bicep curls, and 85% for lateral raises.</p>
+          <p>Five volunteers also used the system over two-week periods. They valued automatic exercise recognition and immediate scoring; they also asked for more exercises, workout history, and better performance in challenging lighting and clothing conditions. These findings point to clear next steps for product development.</p>
+          <p class="article-note">The scoring criteria are based on general fitness principles and have not been validated against assessments by certified trainers. The prototype is an exploration of accessible exercise feedback, not a substitute for professional coaching.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Product skills demonstrated</h2>
+          <ul>
+            <li><strong>Problem framing:</strong> focused the experience on exercise quality feedback for people working out at home.</li>
+            <li><strong>Feature definition:</strong> connected automatic recognition, complete-repetition tracking, and explainable form scoring into one workflow.</li>
+            <li><strong>Iterative product development:</strong> used prototype and testing issues to guide interface and recognition improvements.</li>
+            <li><strong>Technical product thinking:</strong> connected user-facing decisions with the capabilities and limits of pose estimation and real-time computer vision.</li>
+          </ul>
+        </section>
+
+        <nav class="case-next" aria-label="More portfolio links"><a href="index.html#projects">← More projects</a><a href="mailto:yizheng.wang@ip-paris.fr">Get in touch ↗</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer"><span>© 2026 Yizheng Wang</span><span>Designed with curiosity in Paris <b class="footer-star">✳</b></span><a href="mailto:yizheng.wang@ip-paris.fr">Say hello ↗</a></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

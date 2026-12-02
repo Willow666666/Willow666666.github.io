@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f2">
+  <meta name="description" content="A product case study about connecting academic reading, AI assistance, and note-taking in Paper Reader.">
+  <title>Paper Reader — Yizheng Wang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=homepage-manrope-2">
+  <link rel="stylesheet" href="speech-project.css?v=article-layout-3">
+</head>
+<body class="case-study-page">
+  <div class="site-shell">
+    <header class="topbar">
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html#about">About</a>
+        <a class="nav-link" href="index.html#experience">Experience</a>
+        <a class="nav-link active" href="index.html#projects">Projects</a>
+            <a class="nav-link" href="assets/Yizheng_Wang_CV.pdf" target="_blank" rel="noopener">CV</a>
+        <a class="nav-contact" href="mailto:yizheng.wang@ip-paris.fr">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="case-main">
+      <a class="case-back" href="index.html#projects">← Selected projects</a>
+      <article class="case-article">
+        <header class="article-header">
+          <p class="article-meta">Product design · AI workflows · Desktop application</p>
+          <h1>Paper Reader</h1>
+          <p class="article-lead">Connecting academic reading, AI assistance, literature management, and note-taking in one workspace.</p>
+          <p class="article-details">Product Design · Interaction Design · AI Agent Workflows · Front-End Development</p>
+        </header>
+
+        <figure class="article-figure article-video">
+          <video controls preload="metadata" playsinline>
+            <source src="assets/projects/paperreader/videos/demo.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+          </video>
+          <figcaption>Paper Reader product demo.</figcaption>
+        </figure>
+
+        <section class="article-section">
+          <h2>Overview</h2>
+          <p>Paper Reader is a desktop application that brings PDF reading, AI assistance, literature management, and note-taking into one interface. It supports a continuous workflow from finding a paper to understanding its content, recording ideas, and exporting reading outcomes.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>User problems and product goals</h2>
+          <p>Academic reading often involves a PDF reader, an external chatbot, and a separate note-taking application. Moving between these tools can interrupt reading, require users to repeatedly share paper context, and disconnect saved notes from their source pages.</p>
+          <p>The product goal was to shorten the path from encountering a question to understanding and recording an answer. Paper Reader keeps the source visible and connects reading actions directly to AI assistance and notes.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Product structure and feature planning</h2>
+          <p>The application follows the reading process across four connected areas. Library helps readers import, find, categorize, and manage papers. Reader and Summary support close reading as well as structured overviews. Chat provides contextual answers and AI-assisted tasks. Note collects text, highlights, mind maps, and canvas content for later review or export.</p>
+          <p>These areas work together. A reader can find a cited paper through Summary, add it to the Library, annotate it in Reader, and organize figures and quotations on Canvas.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Interaction design</h2>
+          <h3>Ask questions from selected text</h3>
+          <p>Selecting a passage gives readers direct access to explanation, translation, and summarization. The selected text becomes context for the request, and the AI response appears beside the PDF. For broader questions, readers can choose the current page, the whole paper, notes, or papers across the Library, making the request scope visible and controllable.</p>
+
+          <h3>Keep notes connected to their sources</h3>
+          <p>Highlighted passages appear in Note with links back to their source pages. Readers can also capture a figure or paragraph and add it to Canvas alongside their own explanation or sketch.</p>
+          <figure class="article-figure">
+            <img src="assets/projects/paperreader/images/1.png" alt="Reader displays the RAG-Anything paper beside Note, where a saved highlight links back to its source page">
+            <figcaption>A source-linked highlight beside the paper.</figcaption>
+          </figure>
+          <p>Text supports written reflection, Mind map helps connect concepts, and Canvas combines excerpts, images, shapes, and handwriting. Readers can develop notes while keeping the original paper in view.</p>
+
+          <h3>Support both close reading and overview</h3>
+          <p>Reader supports detailed reading and annotation. Summary provides an overview organized into sections such as background, methods, results, and limitations. Chat remains available alongside these views for questions and follow-up tasks.</p>
+          <figure class="article-figure">
+            <img src="assets/projects/paperreader/images/2.png" alt="Summary displays keywords, overview, and background for the NeuS paper beside an AI response in Chat">
+            <figcaption>Paper summary alongside a Chat response.</figcaption>
+          </figure>
+          <p>Voice input creates an editable draft before submission. Gesture controls support scrolling, page navigation, and dictation, helping readers move from browsing a page to asking a question.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>AI agent workflows and user control</h2>
+          <h3>Use one place to ask or take action</h3>
+          <p>Readers can ask “What method does this paper use?” or request “Find and import this paper” through the same Chat composer. The assistant can respond directly or use application tools to complete a task. Available tasks include literature search and import, paper classification, summary and reading-note generation, and export.</p>
+
+          <h3>Connect model decisions to application tools</h3>
+          <p>For a paper import, the application receives the request, searches arXiv, evaluates candidate papers, and imports a confirmed match. The tool layer checks the task scope and candidate ownership before execution. Existing duplicates can be reused, while unavailable papers and failed operations return explicit outcomes.</p>
+
+          <h3>Make progress and review visible</h3>
+          <p>Task activity stays attached to the relevant Chat request. Readers can inspect progress, cancel a task, return to its history, and open the resulting paper or file. Generated reading notes are saved as drafts for review; readers can copy, export, or append them to their notes. Suggestions for reorganizing existing notes also require review before adoption.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Product development and delivery</h2>
+          <p>Paper Reader was implemented with TypeScript, React, and Electron. The interface layer manages reading, Chat, and Note interactions. The main process handles local storage, external requests, and Agent tasks through a typed preload API.</p>
+          <p>Product work focused on translating reading problems into feature requirements and user flows, defining how selected content moves between modules, and handling loading, cancellation, failure, and result review. These decisions were carried through into a working desktop application.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>Product skills demonstrated</h2>
+          <ul>
+            <li><strong>Problem framing and feature planning:</strong> organized the product around interrupted reading, repeated context sharing, and source traceability.</li>
+            <li><strong>Interaction design and information architecture:</strong> connected Reader, Chat, and Note through selection actions, captures, and source links.</li>
+            <li><strong>AI product and Agent workflow design:</strong> mapped natural-language requests to scoped tools, progress feedback, recoverable tasks, and reviewable outputs.</li>
+            <li><strong>Design-to-development execution:</strong> translated product requirements into interface components, interaction states, and application behavior.</li>
+          </ul>
+        </section>
+
+        <nav class="case-next" aria-label="More portfolio links"><a href="index.html#projects">← More projects</a><a href="mailto:yizheng.wang@ip-paris.fr">Get in touch ↗</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer"><span>© 2026 Yizheng Wang</span><span>Designed with curiosity in Paris <b class="footer-star">✳</b></span><a href="mailto:yizheng.wang@ip-paris.fr">Say hello ↗</a></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
